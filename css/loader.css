@@ -1,0 +1,107 @@
+#wfmc-loader {
+  position: fixed;
+  inset: 0;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: 0.35s;
+
+  z-index: 9999999;
+}
+
+#wfmc-loader.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.loader-box {
+  text-align: center;
+}
+
+.loader-logo {
+  width: 125px;
+
+  border-radius: 50%;
+
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.loader-ring {
+  position: relative;
+
+  display: inline-flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+.loader-ring::before {
+  content: "";
+
+  position: absolute;
+
+  width: 155px;
+  height: 155px;
+
+  border-radius: 50%;
+
+  border: 3px solid transparent;
+
+  border-top-color: #d31b1b;
+
+  border-right-color: #d31b1b;
+
+  animation: ring 0.9s linear infinite;
+}
+
+.loader-progress {
+  width: 180px;
+  height: 4px;
+
+  margin: 28px auto 0;
+
+  background: #ddd;
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+.loader-progress span {
+  display: block;
+
+  width: 0;
+
+  height: 100%;
+
+  background: #d31b1b;
+}
+
+.loader-progress.animate span {
+  animation: progress 0.45s linear forwards;
+}
+
+@keyframes ring {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes progress {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: 100%;
+  }
+}

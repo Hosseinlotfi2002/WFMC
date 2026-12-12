@@ -1,0 +1,396 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "iransans";
+}
+
+/*Font*/
+@font-face {
+  font-family: iransans;
+  src: url(../woff/IRANSansX-Medium.woff);
+}
+/*Font*/
+
+/*wrap*/
+div.wrap {
+  background-color: #29bad6;
+  border-bottom: solid #222 1px;
+  height: 30px;
+}
+
+.iconwrap {
+  font-size: 20px;
+}
+
+.phonewrap {
+  font-size: 15px;
+}
+/*wrap*/
+/*HELP*/
+/* LOGO */
+.wfmc-logo {
+  display: flex;
+  align-items: center;
+}
+
+.wfmc-logo img {
+  object-fit: cover;
+  width: 250px;
+  height: 100px;
+}
+/*logo*/
+
+/* MENU */
+nav {
+  border-bottom: 1px lightblue solid;
+}
+.wfmc-menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  flex-direction: row-reverse;
+  gap: 18px;
+  margin: 0;
+  padding: 0;
+}
+
+.wfmc-menu li {
+  position: relative;
+}
+
+.wfmc-item {
+  display: block;
+  text-decoration: none;
+  color: #777;
+  font-size: 12px;
+  font-family: iransans;
+  font-weight: 600;
+  padding: 35px 0;
+  transition: 0.3s;
+  position: relative;
+}
+/* hover */
+.wfmc-item:hover {
+  color: #111;
+}
+
+.wfmc-item .line {
+  position: absolute;
+  left: 0;
+  bottom: 18px;
+  width: 100%;
+  height: 4px;
+  background: #d9d9d9;
+  border-radius: 10px;
+  transform: scaleX(0);
+  transition: 0.3s;
+}
+
+.wfmc-item:hover .line {
+  transform: scaleX(1);
+}
+/* active */
+
+.wfmc-item.active {
+  color: #004cff;
+}
+
+.wfmc-item.active .line {
+  transform: scaleX(1);
+  background: #ff4b3a;
+}
+
+/* LOGIN */
+.login-link {
+  color: #d11b1b;
+}
+
+.login-link:hover {
+  color: #d11b1b;
+}
+/* MOBILE BUTTON */
+
+.wfmc-toggle {
+  display: none;
+  width: 50px;
+  height: 50px;
+  border: none;
+  background: #fff;
+  font-size: 28px;
+  cursor: pointer;
+}
+/* =======================
+      RESPONSIVE
+======================= */
+
+@media (max-width: 991px) {
+  .wfmc-container {
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    padding: 15px;
+  }
+
+  /* لوگو بالای سمت راست */
+  .wfmc-logo {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  /* دکمه همبرگری زیر لوگو و سمت راست */
+  .wfmc-toggle {
+    display: block;
+    margin-top: 10px;
+    margin-right: 0;
+    align-self: flex-end;
+  }
+
+  /* منوی بازشونده */
+  .wfmc-menu {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+  }
+
+  .wfmc-menu.show {
+    display: flex;
+  }
+
+  .wfmc-item {
+    padding: 18px 10px;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+  }
+
+  .wfmc-item .line {
+    display: none;
+  }
+}
+
+@media (max-width: 991px) {
+  .wfmc-container {
+    flex-direction: column !important;
+    align-items: flex-end !important;
+    padding: 15px;
+  }
+
+  .wfmc-logo {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .wfmc-toggle {
+    display: block;
+    margin-top: 10px;
+    align-self: flex-end;
+  }
+
+  .wfmc-menu {
+    width: 100%;
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin-top: 15px;
+    border-top: 1px solid #eee;
+  }
+
+  .wfmc-menu.show {
+    display: flex;
+  }
+
+  .wfmc-item {
+    padding: 18px 10px;
+    text-align: right;
+    border-bottom: 1px solid #eee;
+  }
+
+  .wfmc-item .line {
+    display: none;
+  }
+}
+/*HELP*/
+/*end menu*/
+
+/* LOGIN */
+
+.login-link {
+  color: #d11b1b;
+}
+
+.login-link:hover {
+  color: #d11b1b;
+}
+
+/* MOBILE BUTTON */
+
+.wfmc-toggle {
+  display: none;
+
+  width: 50px;
+
+  height: 50px;
+
+  border: none;
+
+  background: #fff;
+
+  font-size: 28px;
+
+  cursor: pointer;
+}
+
+/* =======================
+      RESPONSIVE
+======================= */
+
+@media (max-width: 991px) {
+  .wfmc-container {
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    padding: 15px;
+  }
+
+  .wfmc-logo {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: flex-end;
+  }
+
+  .wfmc-toggle {
+    display: block;
+
+    margin-top: 10px;
+  }
+
+  .wfmc-menu {
+    width: 100%;
+
+    display: none;
+
+    flex-direction: column;
+
+    align-items: stretch;
+
+    gap: 0;
+
+    margin-top: 15px;
+
+    border-top: 1px solid #eee;
+  }
+
+  .wfmc-menu.show {
+    display: flex;
+  }
+
+  .wfmc-item {
+    padding: 18px 10px;
+
+    text-align: right;
+
+    border-bottom: 1px solid #eee;
+  }
+
+  .wfmc-item .line {
+    display: none;
+  }
+}
+
+/*HELP*/
+
+/*form*/
+html,
+body {
+  height: 100vh;
+}
+
+::placeholder {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
+
+.icon-camera {
+  width: 30px;
+  height: 30px;
+  top: 21px;
+  right: -1px;
+}
+
+/*form*/
+.mtop {
+  margin-top: 80px;
+}
+/*Footer*/
+footer {
+  background-color: #525252;
+}
+
+.footer {
+  background: #525252;
+  border-top: 2px solid #ec1a28;
+  margin-top: 120px;
+}
+
+.heading {
+  color: white;
+  text-align: center;
+  width: 100%;
+  height: 35px;
+  font-size: 18px;
+  border-bottom: 2px solid #000000;
+  padding-bottom: 4px;
+  margin-bottom: 25px;
+  padding-right: 30px;
+}
+
+.ftext {
+  color: #c1c1c1;
+}
+
+.ftext > a {
+  color: #c1c1c1;
+  text-decoration: none;
+}
+
+.ficons {
+  font-size: 40px;
+  color: #c1c1c1;
+  justify-content: center;
+}
+
+.law {
+  font-size: small;
+  direction: rtl;
+  color: white;
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin-right: -15px;
+  margin-left: -15px;
+}
+
+.text-right {
+  text-align: right !important;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.rtl {
+  direction: rtl !important;
+}
+/*footer*/

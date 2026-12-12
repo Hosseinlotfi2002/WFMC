@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/css/persian-datepicker.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.css"
+    />
+
+    <link rel="stylesheet" href="css/radehseni.css" />
+    <link rel="stylesheet" href="fontawesome-free-5.15.4-web/css/all.css" />
+    <link
+      rel="stylesheet"
+      href="node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/css/persian-datepicker.min.css"
+    />
+    <title>ثبت نام مسابقات | WFMC IRAN</title>
+  </head>
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Persian Date -->
+  <script src="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.js"></script>
+
+  <!-- Persian Datepicker -->
+  <script src="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/js/persian-datepicker.min.js"></script>
+  <body>
+    <div class="container py-5">
+      <div class="row">
+        <div class="col-lg-9 mx-auto">
+          <div class="registration-card shadow">
+            <!-- Logo -->
+            <a href="index.html" class="wfmc-logo justify-content-center">
+              <img src="../img/Logo.jpg" alt="WFMC" />
+            </a>
+            <!-- Logo -->
+            <div class="registration-header">
+              <img
+                src="../img/دستکش فایت.png"
+                class="mb-3 rounded w-75 Fightd"
+                alt="WFMC"
+              />
+
+              <h2>ثبت نام مسابقات</h2>
+
+              <p>World Full Contact Martial Arts Federation</p>
+            </div>
+
+            <form id="registration-form">
+              <div class="section-title">
+                <i class="fa fa-user"></i>
+
+                اطلاعات شخصی
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label>نام (فارسی)</label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="firstName"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label>نام خانوادگی (فارسی)</label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="lastName"
+                    required
+                  />
+                </div>
+                <div class="col-md-6 mb-3">
+                  <label>نام (لاتین)</label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="firstName"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label>نام خانوادگی (لاتین)</label>
+
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="lastName"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="birthDate" class="form-label">تاریخ تولد</label>
+                  <input
+                    type="text"
+                    id="birthDate"
+                    class="form-control"
+                    name="birthDate"
+                    autocomplete="off"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="age" class="form-label">سن</label>
+                  <input
+                    type="number"
+                    id="age"
+                    class="form-control"
+                    name="age"
+                    readonly
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label> جنسیت </label>
+
+                  <select class="form-select" id="gender" required>
+                    <option value="">انتخاب کنید</option>
+
+                    <option>آقا</option>
+
+                    <option>خانم</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label> شماره موبایل </label>
+
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="phone"
+                    placeholder="09xxxxxxxxx"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="section-title">
+                <i class="fa fa-trophy"></i>
+
+                اطلاعات مسابقه
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label> سبک </label>
+
+                  <select class="form-select" id="style" required>
+                    <option value="">انتخاب کنید</option>
+                    <option>BOXING</option>
+                    <option>Kick BOXING</option>
+                    <option>K1</option>
+                    <option>Muay Thai</option>
+                    <option>MMA</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="ageCategory" class="form-label">رده سنی</label>
+
+                  <select
+                    class="form-select"
+                    id="ageCategory"
+                    name="ageCategory"
+                    required
+                    disabled
+                  >
+                    <option value="">ابتدا تاریخ تولد را انتخاب کنید</option>
+                    <option value="نونهالان">نونهالان (۱۳ تا ۱۴ سال)</option>
+                    <option value="نوجوانان">نوجوانان (۱۵ تا ۱۶ سال)</option>
+                    <option value="جوانان">جوانان (۱۷ تا ۱۸ سال)</option>
+                    <option value="امیدها">امیدها (۱۹ تا ۲۲ سال)</option>
+                    <option value="بزرگسالان">بزرگسالان (۱۹ تا ۴۰ سال)</option>
+                  </select>
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label for="weightCategory" class="form-label"
+                    >وزن (کیلوگرم)</label
+                  >
+                  <input
+                    type="number"
+                    id="weightCategory"
+                    name="weightCategory"
+                    class="form-select"
+                    min="1"
+                    max="300"
+                    step="0.1"
+                    placeholder="وزن خود را وارد کنید"
+                    required
+                    disabled
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label> قد (cm) </label>
+
+                  <input type="number" class="form-control" id="height" />
+                </div>
+              </div>
+
+              <!-- مدارک -->
+              <div class="section-title mt-4">
+                <i class="fa fa-folder-open"></i>
+
+                مدارک
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3">
+                  <label>عکس پرسنلی</label>
+
+                  <input
+                    type="file"
+                    class="form-control"
+                    id="personalImage"
+                    accept="image/*"
+                    required
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3">
+                  <label>تصویر بیمه ورزشی</label>
+
+                  <input
+                    type="file"
+                    class="form-control"
+                    id="insuranceImage"
+                    accept="image/*"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col-md-6 mb-3 d-none" id="nationalCardBox">
+                  <label>تصویر کارت ملی</label>
+
+                  <input
+                    type="file"
+                    class="form-control"
+                    id="nationalCard"
+                    accept="image/*"
+                  />
+                </div>
+
+                <div class="col-md-6 mb-3" id="birthCertificateBox">
+                  <label>تصویر شناسنامه</label>
+
+                  <input
+                    type="file"
+                    class="form-control"
+                    id="birthCertificate"
+                    accept="image/*"
+                  />
+                </div>
+              </div>
+
+              <!-- قوانین -->
+
+              <div class="section-title mt-4">
+                <i class="fa fa-circle-check"></i>
+
+                قوانین مسابقات
+              </div>
+
+              <div class="form-check my-3">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  id="rules"
+                  required
+                />
+
+                <label class="form-check-label" for="rules">
+                  تمامی قوانین مسابقات را مطالعه کرده و مسئولیت صحت اطلاعات وارد
+                  شده را می‌پذیرم.
+                </label>
+              </div>
+
+              <div class="text-center mt-4">
+                <button class="btn btn-danger btn-lg px-5" type="submit">
+                  ثبت نام مسابقه
+                </button>
+              </div>
+            </form>
+            <div id="competition-card" style="display: none" class="mt-5">
+              <div class="card shadow-lg">
+                <div class="card-body">
+                  <div class="text-center">
+                    <img src="../img/Favicon.jpg" width="90" />
+
+                    <h3>WFMC IRAN</h3>
+
+                    <p>Competition Card</p>
+                  </div>
+
+                  <div class="text-center">
+                    <img
+                      id="card-photo"
+                      src="../img/user.png"
+                      width="150"
+                      class="rounded"
+                    />
+                  </div>
+
+                  <table class="table mt-4">
+                    <tr>
+                      <th>نام</th>
+
+                      <td id="card-name"></td>
+                    </tr>
+
+                    <tr>
+                      <th>نام خانوادگی</th>
+
+                      <td id="card-lastname"></td>
+                    </tr>
+
+                    <tr>
+                      <th>رده</th>
+
+                      <td id="card-category"></td>
+                    </tr>
+
+                    <tr>
+                      <th>وزن</th>
+
+                      <td id="card-weight"></td>
+                    </tr>
+
+                    <tr>
+                      <th>Card ID</th>
+
+                      <td id="card-id"></td>
+                    </tr>
+                  </table>
+
+                  <div id="qrcode" class="text-center my-3"></div>
+
+                  <button onclick="printCard()" class="btn btn-success w-100">
+                    چاپ کارت
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--footer-->
+    <footer class="container-fluid footer iransans">
+      <div class="container">
+        <div class="row rtl text-right">
+          <div class="col-md-3 mb-5 mt-5">
+            <h5 class="heading">ارتباط با ما</h5>
+            <ul class="list-unstyled">
+              <li class="ftext">
+                <i class="p-3 fa fa-phone"></i
+                ><a class="text-light link-info" href="tel:۸۸۳۴۴۹۹۵ (۰۲۱)"
+                  >۸۸۳۴۴۹۹۵ (۰۲۱)</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-phone"></i
+                ><a class="text-light link-info" href="tel:09124758145"
+                  >09124758145</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-envelope"></i>info@WFMC.ir
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-location-arrow"></i>نشانی:
+                <p>
+                  تهران، اسلامشهر ، انتهای خیابان آیت الله کاشانی ، بعد از
+                  زیرگذر ، ورزشگاه امام خمینی
+                </p>
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 mb-5 mt-5">
+            <h5 class="heading">پیوندها</h5>
+            <ul class="list-unstyled">
+              <li class="ftext">
+                <i class="p-3 fa fa-photo-video"></i
+                ><a class="text-light link-info" href="gallery.html"
+                  >رسانه تصویری</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-newspaper"></i
+                ><a class="text-light link-info" href="#etelaeieh"
+                  >اطلاعیه ها</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-person-booth"></i
+                ><a class="text-light link-info" href="#">ورود نمایندگان</a>
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-ring"></i
+                ><a class="text-light link-info" href="sabk.html">سبک ها</a>
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-envelope"></i
+                ><a class="text-light link-info" href="#khabarr">اخبار</a>
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-user"></i
+                ><a class="text-light link-info" href="signup.html"
+                  >عضویت/ورود</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 mb-5 mt-5">
+            <h5 class="heading">پیوندهای مرتبط</h5>
+            <ul class="list-unstyled">
+              <li class="ftext">
+                <i class="p-3 fa fa-flag"></i
+                ><a class="text-light link-info" href="https://msy.gov.ir/"
+                  >وزارت ورزش و جوانان</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-flag"></i
+                ><a class="text-light link-info" href="https://www.olympic.ir/"
+                  >کمیته ملی المپیک</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-flag"></i
+                ><a class="text-light link-info" href="https://www.ifsm.ir/"
+                  >فدراسیون پزشکی ورزشی</a
+                >
+              </li>
+              <li class="ftext">
+                <i class="p-3 fa fa-hospital"></i
+                ><a class="text-light link-info" href="https://athlete.ifsm.ir/"
+                  >صدور آنلاین خدمات درمانی(بیمه ورزشی)</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div class="col-md-3 mb-5 mt-5">
+            <h5 class="heading">شبکه های اجتماعی</h5>
+            <div class="text-center">
+              <a href="#"
+                ><i
+                  class="ficons m-2 p-3 fa-brands fab fa-telegram"
+                  title="تلگرام"
+                ></i
+              ></a>
+              <a href="#"
+                ><i
+                  class="ficons m-2 p-3 fa-brands fab fa-instagram"
+                  title="اینستاگرام"
+                ></i
+              ></a>
+              <a href="#"
+                ><i
+                  class="ficons m-2 p-3 fa-brands fab fa-whatsapp"
+                  title="واتساپ"
+                ></i
+              ></a>
+              <h5 class="heading mt-3">ویدئوهای آموزش سیستم</h5>
+              <a href="#" title="#">
+                <img src="img/ویدئو.jpg" class="img-fluid" title="#" />
+              </a>
+            </div>
+          </div>
+          <hr />
+          <div class="law">
+            <p>کلیه حقوق محفوظ و متعلق به WFMC می باشد.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!--footer-->
+
+    <!--js-->
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/radehseni.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/persian-date@1.1.0/dist/persian-date.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/persian-datepicker@1.2.0/dist/js/persian-datepicker.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!--js-->
+  </body>
+</html>
